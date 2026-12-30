@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Sajedul Islam Rakib, Flutter developer. Android and iOS apps, from the first screen to the backend.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/banner-light.png" alt="Sajedul Islam Rakib, Flutter developer. Android and iOS apps, from the first screen to the backend.">
 </picture>
 </p>
 
@@ -14,21 +14,21 @@ I build mobile apps with Flutter, and the APIs and databases behind them. Most o
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/sanchay.png" alt="Sanchay: balance, quick log and savings goal screens">
+      <img src="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/sanchay.png" alt="Sanchay: balance, quick log and savings goal screens">
       <p><b>Sanchay</b><br>Income, spending, budgets and savings goals. Records save on the phone first, then sync.<br><sub>Flutter, Riverpod, Drift, Supabase</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/classmate.png" alt="Classmate: home screen and an inclined plane simulation">
+      <img src="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/classmate.png" alt="Classmate: home screen and an inclined plane simulation">
       <p><b>Classmate</b><br>Science and maths simulations. Students change a value and the drawing and graph update at once.<br><sub>Flutter, Riverpod, CustomPainter</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/sonkolpo.png" alt="Sonkolpo: study timer screen">
+      <img src="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/sonkolpo.png" alt="Sonkolpo: study timer screen">
       <p><b>Sonkolpo</b><br>Daily limits for reels, apps and sites, enforced by a native Android service I connected to Flutter.<br><sub>Flutter, Kotlin, Riverpod, Drift</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/khamar-khata.png" alt="Khamar Khata: profit page for one cow and the milk entry screen">
+      <img src="https://raw.githubusercontent.com/sajedulislamrakib/sajedulislamrakib/main/assets/khamar-khata.png" alt="Khamar Khata: profit page for one cow and the milk entry screen">
       <p><b>Khamar Khata</b><br>An offline farm ledger that shows the profit or loss of every animal. I lead the product and build it with AI coding tools.<br><sub>Flutter, Riverpod, Drift, Supabase</sub></p>
     </td>
   </tr>
