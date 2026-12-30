@@ -5,6 +5,9 @@ I build mobile apps with Flutter, and the APIs and databases behind them. Most o
 <p>
 <a href="https://www.upwork.com/freelancers/~0182a6aaf4688a378f"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@fa6ebb8e3e9dff592038afb548d7c04f990a7970/assets/btn-hire.svg" height="48" alt="Hire me on Upwork"></a>
 <a href="https://www.linkedin.com/in/sajedulislamrakib"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@fa6ebb8e3e9dff592038afb548d7c04f990a7970/assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="mailto:rakib.sajedul@gmail.com"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@fa6ebb8e3e9dff592038afb548d7c04f990a7970/assets/btn-email.svg" height="48" alt="Email me"></a>
+<a href="https://www.facebook.com/sajedulrakib"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@fa6ebb8e3e9dff592038afb548d7c04f990a7970/assets/btn-facebook.svg" height="48" alt="Facebook"></a>
+<a href="https://www.instagram.com/sajedulrakib/"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@fa6ebb8e3e9dff592038afb548d7c04f990a7970/assets/btn-instagram.svg" height="48" alt="Instagram"></a>
 </p>
 
 ## Apps I'm building
