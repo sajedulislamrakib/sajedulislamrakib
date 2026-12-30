@@ -1,14 +1,14 @@
-<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/hero.svg" width="100%" alt="Sajedul Islam Rakib, Flutter developer for Android and iOS, from the first screen to the backend"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/hero.svg" width="100%" alt="Sajedul Islam Rakib, Flutter developer for Android and iOS, from the first screen to the backend"></p>
 
 I build mobile apps with Flutter, and the APIs and databases behind them. Most of my apps keep working without internet and sync when the connection returns. I work as a Flutter developer at InComIT Solution, turning a web-based real estate ERP into a mobile app.
 
-<p><a href="https://www.upwork.com/freelancers/~0182a6aaf4688a378f"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/hire.svg" height="52" alt="Hire me on Upwork"></a></p>
+<p><a href="https://www.upwork.com/freelancers/~0182a6aaf4688a378f"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/hire.svg" height="52" alt="Hire me on Upwork"></a></p>
 
 ## Apps I'm building
 
-<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/sanchay.webp" width="100%" alt="Sanchay: income, budgets and savings goals that work without internet"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/classmate.webp" width="50%" alt="Classmate: science and maths that students can move and test"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/sonkolpo.webp" width="50%" alt="Sonkolpo: limits reels, apps and sites with rules you set"></p>
-<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/khamar-khata.webp" width="100%" alt="Khamar Khata: an offline farm ledger that shows the profit or loss of every animal"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/sanchay.webp" width="100%" alt="Sanchay: income, budgets and savings goals that work without internet"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/classmate.webp" width="50%" alt="Classmate: science and maths that students can move and test"><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/sonkolpo.webp" width="50%" alt="Sonkolpo: limits reels, apps and sites with rules you set"></p>
+<p><img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/khamar-khata.webp" width="100%" alt="Khamar Khata: an offline farm ledger that shows the profit or loss of every animal"></p>
 
 - **Sanchay** saves every record on the phone first, then syncs. Flutter, Riverpod, Drift, Supabase.
 - **Classmate** redraws its simulations and graphs as students change a value. Flutter, Riverpod, CustomPainter.
@@ -28,16 +28,16 @@ All four are still in development and their code is private. I'm happy to demo t
 ## What I work with
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-flutter.svg" width="132" alt="Flutter">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-dart.svg" width="132" alt="Dart">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-kotlin.svg" width="132" alt="Kotlin">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-android.svg" width="132" alt="Android">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-firebase.svg" width="132" alt="Firebase">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-supabase.svg" width="132" alt="Supabase">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-sqlite.svg" width="132" alt="SQLite">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-nodejs.svg" width="132" alt="Node.js">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-typescript.svg" width="132" alt="TypeScript">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-react.svg" width="132" alt="React">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-nextjs.svg" width="132" alt="Next.js">
-<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@94bbdbf1c423460c51a7afa92b5091012aef8e15/assets/tech-mongodb.svg" width="132" alt="MongoDB">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-flutter.svg" width="132" alt="Flutter">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-dart.svg" width="132" alt="Dart">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-kotlin.svg" width="132" alt="Kotlin">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-android.svg" width="132" alt="Android">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-firebase.svg" width="132" alt="Firebase">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-supabase.svg" width="132" alt="Supabase">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-sqlite.svg" width="132" alt="SQLite">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-nodejs.svg" width="132" alt="Node.js">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-typescript.svg" width="132" alt="TypeScript">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-react.svg" width="132" alt="React">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-nextjs.svg" width="132" alt="Next.js">
+<img src="https://cdn.jsdelivr.net/gh/sajedulislamrakib/sajedulislamrakib@2ae66471634f742e32c27d56a1eeed497a7c6267/assets/tech-mongodb.svg" width="132" alt="MongoDB">
 </p>
